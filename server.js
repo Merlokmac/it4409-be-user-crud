@@ -309,6 +309,10 @@ app.delete("/api/users/:id", async (req, res) => {
   }
 });
 
+app.get("/", (req, res) => {
+  res.json({ message: "User CRUD API đang chạy", users: "/api/users", health: "/api/health" });
+});
+
 app.get("/api/health", (req, res) => {
   res.json({
     status: "ok",
